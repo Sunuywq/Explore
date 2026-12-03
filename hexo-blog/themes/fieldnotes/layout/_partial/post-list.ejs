@@ -1,0 +1,8 @@
+<ul class="list">
+<% entries.limit(maxEntries).each(function(post) { %>
+  <li><a class="entry" href="<%= url_for(post.path) %>">
+    <span><strong><%= post.title %></strong><% if (post.description) { %><span class="excerpt"><%= post.description %></span><% } %></span>
+    <span class="arrow" aria-hidden="true">↗</span>
+  </a></li>
+<% }); %>
+</ul>

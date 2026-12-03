@@ -1,0 +1,22 @@
+title: 桑梓焱的博客
+subtitle: 记录科研、嵌入式和把想法做成项目的过程。
+description: 桑梓焱的个人博客，记录科研、嵌入式和项目实践。
+author: 桑梓焱
+language: zh-CN
+timezone: Asia/Macau
+url: http://localhost:4000/
+root: /
+permalink: posts/:name/
+source_dir: source
+public_dir: public
+theme: fieldnotes
+new_post_name: :title.md
+default_layout: post
+relative_link: false
+external_link:
+  enable: false
+per_page: 0
+archive_generator:
+  per_page: 0
+  yearly: false
+  monthly: false

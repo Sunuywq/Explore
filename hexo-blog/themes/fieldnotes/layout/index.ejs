@@ -1,0 +1,11 @@
+<div class="home">
+  <section class="hero" aria-labelledby="intro">
+    <p class="eyebrow" lang="en">ZIYAN SANG · PERSONAL BLOG</p>
+    <h1 id="intro"><%= config.title %></h1>
+    <p class="lead"><%= config.subtitle %></p>
+  </section>
+  <section class="posts" aria-labelledby="latest">
+    <div class="list-heading"><h2 id="latest">最新文章</h2><a href="<%= url_for('/archives/') %>">查看归档</a></div>
+    <%- partial('_partial/post-list', { entries: page.posts, maxEntries: 6 }) %>
+  </section>
+</div>

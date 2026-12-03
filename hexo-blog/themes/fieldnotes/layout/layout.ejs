@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="<%= page.description || config.description %>">
+  <title><%= page.title ? page.title + ' · ' : '' %><%= config.title %></title>
+  <link rel="stylesheet" href="<%= url_for('/css/site.css') %>">
+  <link rel="icon" href="<%= url_for('/icon.svg') %>" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="bar shell"><a class="brand" href="<%= url_for('/') %>"><span aria-hidden="true">✳</span> <%= config.title %></a><nav aria-label="主导航"><a href="<%= url_for('/archives/') %>">文章归档</a></nav></header>
+  <main class="shell" id="main"><%- body %></main>
+  <footer class="shell footer"><span><%= config.author %> / Ziyan Sang</span><span>个人博客</span></footer>
+</body>
+</html>
